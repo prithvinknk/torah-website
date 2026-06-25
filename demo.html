@@ -1,0 +1,1795 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torah Academy | Elite Home Tutors</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel for titles, Inter for legible body copy -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet font-display">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            deep: '#030a16',
+                            card: '#0a1526',
+                            premium: '#112240',
+                        },
+                        gold: {
+                            classic: '#d4af37',
+                            light: '#f3cd57',
+                            dark: '#aa841c',
+                            glow: 'rgba(212, 175, 55, 0.15)',
+                        }
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #030a16;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom neon gold glow effects */
+        .gold-glow {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+        }
+        .gold-glow-hover:hover {
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.35);
+        }
+        /* Touch safety adjustments */
+        button, a, select, input, textarea {
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Hide scrollbars for layout tabs */
+        .scrollbar-none::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-none {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+    <!-- Brand Premium Header - Mobile Optimized Height and Padding -->
+    <header class="w-full py-4 md:py-6 px-4 md:px-12 border-b border-gold-glow bg-navy-deep/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex flex-row items-center justify-between gap-2">
+            <div class="flex items-center gap-2 sm:gap-3 cursor-pointer select-none" onclick="navigateTo('home')">
+                <!-- Premium Dynamic Emblem using precise paths -->
+                <svg class="w-8 h-8 sm:w-10 sm:h-10 text-gold-classic flex-shrink-0" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 20 L32 10 L52 20 L32 30 Z" stroke-linejoin="round"/>
+                    <path d="M12 20 L12 44 C12 50, 32 56, 32 56 C32 56, 52 50, 52 44 L52 20" stroke-linejoin="round"/>
+                    <path d="M32 30 L32 56"/>
+                    <path d="M18 28 C24 32, 40 32, 46 28" stroke-linejoin="round"/>
+                    <circle cx="32" cy="10" r="1.5" fill="currentColor"/>
+                </svg>
+                <div>
+                    <span class="font-cinzel text-lg sm:text-2xl font-bold tracking-widest text-white">TORAH</span>
+                    <span class="block text-[8px] sm:text-[9px] tracking-[0.35em] text-gold-classic font-semibold -mt-1">ACADEMY</span>
+                </div>
+            </div>
+            
+            <!-- Gateway trigger (Header Top-Right) -->
+            <div id="staff-portal-btn-container" class="flex items-center gap-2 text-[10px] sm:text-xs font-medium tracking-wider">
+                <button onclick="openGatewayModal()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-navy-premium border border-gold-glow text-gold-classic hover:text-white hover:border-gold-classic transition-all outline-none">
+                    <svg class="w-3.5 h-3.5 text-gold-classic flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    <span>Staff Portal</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow flex items-center justify-center py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
+        <div class="w-full max-w-5xl mx-auto">
+
+            <!-- PAGE 1: Grand Home Page -->
+            <div id="page-home" class="space-y-10 sm:space-y-12 transition-all duration-500">
+                
+                <!-- Main Grand Brand Block -->
+                <div class="text-center space-y-6">
+                    <div class="inline-block px-3.5 py-1 border border-gold-classic/40 rounded-full text-gold-classic text-[10px] sm:text-xs tracking-[0.2em] sm:tracking-[0.25em] uppercase bg-gold-glow/5">
+                        Bridging Minds. Building Futures.
+                    </div>
+                    
+                    <h1 class="font-cinzel text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight px-1">
+                        TORAH ACADEMY
+                    </h1>
+                    
+                    <!-- Official content extracted from 1000051709.jpg -->
+                    <div class="max-w-3xl mx-auto space-y-4 px-2">
+                        <p class="text-sm sm:text-base md:text-lg text-slate-300 font-light leading-relaxed">
+                            We are your trusted middlemen for highly private home tuitions. At Torah Academy, <span class="text-gold-classic font-semibold">we are the bridge</span> that directly connects premier verified tutors with ambitious students to deliver personalized learning and proven progress.
+                        </p>
+                        <p class="text-[11px] sm:text-sm text-gold-classic font-semibold tracking-widest uppercase">
+                            100% PRIVATE &bull; SAFE &bull; RELIABLE &bull; TRUSTED
+                        </p>
+                    </div>
+
+                    <!-- Direct CTA Link sitting below the introductory text -->
+                    <div class="pt-4 sm:pt-6 px-4 sm:px-0 flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <button onclick="navigateTo('signup')" class="gold-glow gold-glow-hover w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-gold-dark via-gold-classic to-gold-light text-navy-deep text-xs sm:text-sm font-bold tracking-widest uppercase rounded-lg transform hover:-translate-y-1 transition-all duration-300">
+                            <span>Register For Tuitions</span>
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Locations Coverage Badge Block -->
+                <div class="bg-navy-card border border-gold-glow rounded-2xl p-5 sm:p-8 space-y-4 text-center mx-2 sm:mx-0">
+                    <div class="flex justify-center">
+                        <span class="p-2 bg-gold-glow/10 rounded-full text-gold-classic">
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <h3 class="font-cinzel text-base sm:text-lg tracking-wider text-gold-classic font-semibold">Conveniently Close to You</h3>
+                    <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
+                        Delivering elite personalized attention across <span class="text-white font-semibold">Hennur, Kalyan Nagar, Rammurthy Nagar, Kothnur</span>, and closely related nearby areas.
+                    </p>
+                    <div class="flex flex-wrap gap-1.5 sm:gap-2 justify-center pt-2 max-w-md mx-auto">
+                        <span class="text-[10px] sm:text-xs px-2.5 py-1 bg-navy-premium text-slate-300 rounded-full border border-slate-700">Hennur</span>
+                        <span class="text-[10px] sm:text-xs px-2.5 py-1 bg-navy-premium text-slate-300 rounded-full border border-slate-700">Kalyan Nagar</span>
+                        <span class="text-[10px] sm:text-xs px-2.5 py-1 bg-navy-premium text-slate-300 rounded-full border border-slate-700">Rammurthy Nagar</span>
+                        <span class="text-[10px] sm:text-xs px-2.5 py-1 bg-navy-premium text-slate-300 rounded-full border border-slate-700">Kothnur</span>
+                        <span class="text-[10px] sm:text-xs px-2.5 py-1 bg-navy-premium text-gold-classic rounded-full border border-gold-classic/30">& Nearby Areas</span>
+                    </div>
+                </div>
+
+                <!-- Trust Pillars -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 px-2 sm:px-0">
+                    <div class="bg-navy-premium/60 border border-slate-800/80 p-5 rounded-xl space-y-3">
+                        <div class="text-gold-classic">
+                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-xs sm:text-sm tracking-wider font-semibold text-white">Verified Tutors</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Security and high-pedigree you can rely on. Tutors undergo rigorous background verification checks.</p>
+                    </div>
+
+                    <div class="bg-navy-premium/60 border border-slate-800/80 p-5 rounded-xl space-y-3">
+                        <div class="text-gold-classic">
+                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-xs sm:text-sm tracking-wider font-semibold text-white">Safe & Private</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Complete privacy is our structural priority. One-on-one sessions in the comfort of your home.</p>
+                    </div>
+
+                    <div class="bg-navy-premium/60 border border-slate-800/80 p-5 rounded-xl space-y-3">
+                        <div class="text-gold-classic">
+                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-xs sm:text-sm tracking-wider font-semibold text-white">All Grades & Subjects</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">From basics to brilliance. Customized dynamic modules for primary, secondary, and senior classes.</p>
+                    </div>
+
+                    <div class="bg-navy-premium/60 border border-slate-800/80 p-5 rounded-xl space-y-3">
+                        <div class="text-gold-classic">
+                            <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <h4 class="font-cinzel text-xs sm:text-sm tracking-wider font-semibold text-white">Better Results</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">High level personalized guidance. Proven metrics showing immediate academic boost and grade enhancement.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 2: Student Onboarding Form -->
+            <div id="page-signup" class="hidden space-y-6 sm:space-y-8 transition-all duration-500">
+                <div class="text-center space-y-2">
+                    <button onclick="navigateTo('home')" class="inline-flex items-center text-[10px] sm:text-xs text-gold-classic hover:text-white uppercase tracking-widest gap-2 transition-colors mb-2">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                        <span>Return To Main</span>
+                    </button>
+                    <h2 class="font-cinzel text-2xl sm:text-3xl font-bold tracking-wider text-white">Student Onboarding</h2>
+                    <p class="text-[9px] sm:text-xs text-gold-classic tracking-[0.2em] uppercase">Begin your custom path from basics to brilliance</p>
+                </div>
+
+                <div class="bg-navy-card border border-gold-glow/50 rounded-2xl p-5 sm:p-10 shadow-2xl relative mx-1 sm:mx-0">
+                    <form id="tuitionForm" onsubmit="submitOnboardingForm(event)" class="space-y-5 sm:space-y-6">
+                        <!-- Name -->
+                        <div class="space-y-2">
+                            <label for="studentName" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">1. Full Name</label>
+                            <input type="text" id="studentName" required placeholder="e.g. Rachel Green" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                        </div>
+
+                        <!-- Mobile and Email Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                            <!-- Mobile Number -->
+                            <div class="space-y-2">
+                                <label for="mobileNumber" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">2. Mobile Number</label>
+                                <input type="tel" id="mobileNumber" required placeholder="e.g. +91 80733 04510" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="space-y-2">
+                                <label for="emailAddress" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">3. Email Address</label>
+                                <input type="email" id="emailAddress" required placeholder="e.g. contact@torah.academy" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Home Address -->
+                        <div class="space-y-2">
+                            <label for="studentAddress" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">4. Home Address</label>
+                            <input type="text" id="studentAddress" required placeholder="e.g. Flat 302, Royal Residency, Hennur" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                        </div>
+
+                        <!-- DOB and Age Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                            <!-- Date of Birth -->
+                            <div class="space-y-2">
+                                <label for="dob" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">5. Date of Birth</label>
+                                <input type="date" id="dob" required 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white transition-all outline-none">
+                            </div>
+
+                            <!-- Age -->
+                            <div class="space-y-2">
+                                <label for="age" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">6. Age</label>
+                                <input type="number" id="age" min="4" max="99" required placeholder="Student's Age" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Grade and Board Select Dropdowns -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                            <!-- Grade / Standard -->
+                            <div class="space-y-2">
+                                <label for="grade" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">7. Grade / Standard</label>
+                                <select id="grade" required 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white transition-all outline-none">
+                                    <option value="" disabled selected class="text-slate-500">Select exact grade</option>
+                                    <optgroup label="Primary School" class="text-slate-400 bg-navy-deep font-semibold">
+                                        <option value="Grade 1" class="text-white bg-navy-premium">Grade 1</option>
+                                        <option value="Grade 2" class="text-white bg-navy-premium">Grade 2</option>
+                                        <option value="Grade 3" class="text-white bg-navy-premium">Grade 3</option>
+                                        <option value="Grade 4" class="text-white bg-navy-premium">Grade 4</option>
+                                        <option value="Grade 5" class="text-white bg-navy-premium">Grade 5</option>
+                                    </optgroup>
+                                    <optgroup label="Middle School" class="text-slate-400 bg-navy-deep font-semibold">
+                                        <option value="Grade 6" class="text-white bg-navy-premium">Grade 6</option>
+                                        <option value="Grade 7" class="text-white bg-navy-premium">Grade 7</option>
+                                        <option value="Grade 8" class="text-white bg-navy-premium">Grade 8</option>
+                                    </optgroup>
+                                    <optgroup label="High School" class="text-slate-400 bg-navy-deep font-semibold">
+                                        <option value="Grade 9" class="text-white bg-navy-premium">Grade 9</option>
+                                        <option value="Grade 10" class="text-white bg-navy-premium">Grade 10</option>
+                                    </optgroup>
+                                    <optgroup label="Senior Secondary / PUC" class="text-slate-400 bg-navy-deep font-semibold">
+                                        <option value="Grade 11 / 1st PUC" class="text-white bg-navy-premium">Grade 11 / 1st PUC</option>
+                                        <option value="Grade 12 / 2nd PUC" class="text-white bg-navy-premium">Grade 12 / 2nd PUC</option>
+                                    </optgroup>
+                                    <option value="Other / Specialty Grade" class="text-white bg-navy-premium">Other / Specialty Grade</option>
+                                </select>
+                            </div>
+
+                            <!-- Board -->
+                            <div class="space-y-2">
+                                <label for="board" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">8. Which Board are you studying?</label>
+                                <select id="board" required 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white transition-all outline-none">
+                                    <option value="" disabled selected class="text-slate-500">Select standard board</option>
+                                    <option value="CBSE">CBSE (Central Board)</option>
+                                    <option value="ICSE / ISC">ICSE / ISC</option>
+                                    <option value="Cambridge / IGCSE">Cambridge / IGCSE</option>
+                                    <option value="International Baccalaureate (IB)">International Baccalaureate (IB)</option>
+                                    <option value="State Board">State Board</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Subjects Required -->
+                        <div class="space-y-2">
+                            <label for="subjects" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">9. Subjects required for tuitions</label>
+                            <input type="text" id="subjects" required placeholder="e.g. Mathematics, Physics, Chemistry" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                        </div>
+
+                        <!-- Timings & Hours -->
+                        <div class="space-y-2">
+                            <label for="timings" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">10. Number of Hours (Specify preferred timings)</label>
+                            <textarea id="timings" rows="3" required placeholder="e.g. 4 hours per week (Prefer Saturday/Sunday mornings 10:00 AM - 12:00 PM)" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none"></textarea>
+                        </div>
+
+                        <!-- Register Submit Button -->
+                        <div class="pt-4">
+                            <button type="submit" id="submitBtn" class="gold-glow gold-glow-hover w-full py-4 bg-gradient-to-r from-gold-dark via-gold-classic to-gold-light text-navy-deep text-xs sm:text-sm font-bold tracking-widest uppercase rounded-lg transform hover:-translate-y-0.5 transition-all duration-200">
+                                Submit Admission Application
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- PAGE 5: Tutor / Teacher Sign Up Page -->
+            <div id="page-tutorsignup" class="hidden space-y-6 sm:space-y-8 transition-all duration-500">
+                <div class="text-center space-y-2">
+                    <button onclick="navigateTo('home')" class="inline-flex items-center text-[10px] sm:text-xs text-gold-classic hover:text-white uppercase tracking-widest gap-2 transition-colors mb-2">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                        <span>Return To Main</span>
+                    </button>
+                    <h2 class="font-cinzel text-2xl sm:text-3xl font-bold tracking-wider text-white">Tutor Application</h2>
+                    <p class="text-[9px] sm:text-xs text-gold-classic tracking-[0.2em] uppercase">Join our network of elite private educators</p>
+                </div>
+
+                <!-- Tutor Form Card -->
+                <div class="bg-navy-card border border-gold-glow/50 rounded-2xl p-5 sm:p-10 shadow-2xl relative mx-1 sm:mx-0">
+                    <form id="tutorForm" onsubmit="submitTutorForm(event)" class="space-y-5 sm:space-y-6">
+                        <!-- Tutor Name -->
+                        <div class="space-y-2">
+                            <label for="tutorName" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">1. Full Name</label>
+                            <input type="text" id="tutorName" required placeholder="e.g. Prof. David Miller" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                        </div>
+
+                        <!-- Mobile and Email Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                            <!-- Mobile Number -->
+                            <div class="space-y-2">
+                                <label for="tutorMobile" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">2. Mobile Number</label>
+                                <input type="tel" id="tutorMobile" required placeholder="e.g. +91 98765 43210" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="space-y-2">
+                                <label for="tutorEmail" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">3. Email Address</label>
+                                <input type="email" id="tutorEmail" required placeholder="e.g. david.miller@example.com" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Age, DOB, and Experience Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
+                            <!-- Date of Birth -->
+                            <div class="space-y-2">
+                                <label for="tutorDob" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">4. Date of Birth</label>
+                                <input type="date" id="tutorDob" required 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white transition-all outline-none">
+                            </div>
+
+                            <!-- Age -->
+                            <div class="space-y-2">
+                                <label for="tutorAge" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">5. Age</label>
+                                <input type="number" id="tutorAge" min="18" max="99" required placeholder="Your Age" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+
+                            <!-- Experience -->
+                            <div class="space-y-2">
+                                <label for="tutorExperience" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">6. Years of Experience</label>
+                                <input type="number" id="tutorExperience" min="0" max="60" required placeholder="e.g. 5 Years" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+                        </div>
+
+                        <!-- ID Proof Type, Number, and PDF Upload Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 sm:gap-6">
+                            <!-- ID Proof Type Selector -->
+                            <div class="space-y-2">
+                                <label for="tutorIdType" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">7. ID Proof Type</label>
+                                <select id="tutorIdType" required 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white transition-all outline-none">
+                                    <option value="" disabled selected>Select proof document</option>
+                                    <option value="Aadhaar Card">Aadhaar Card (UIDAI)</option>
+                                    <option value="PAN Card">PAN Card</option>
+                                    <option value="Passport">Passport</option>
+                                    <option value="Voter ID">Voter ID</option>
+                                    <option value="Driver's License">Driver's License</option>
+                                </select>
+                            </div>
+
+                            <!-- ID Proof Number -->
+                            <div class="space-y-2">
+                                <label for="tutorIdNumber" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">8. ID Document Number</label>
+                                <input type="text" id="tutorIdNumber" required placeholder="Enter ID number" 
+                                    class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                            </div>
+
+                            <!-- ID PDF Upload -->
+                            <div class="space-y-2">
+                                <label class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">9. ID Proof PDF Upload</label>
+                                <div class="relative w-full">
+                                    <input type="file" id="tutorIdPdf" required accept=".pdf" onchange="handleTutorPdfSelected(event)" class="hidden">
+                                    <label for="tutorIdPdf" class="flex items-center justify-between w-full bg-navy-premium/50 border border-dashed border-slate-700 hover:border-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm text-slate-400 placeholder-slate-500 transition-all cursor-pointer">
+                                        <span id="tutorPdfPlaceholder" class="truncate">Select ID PDF File</span>
+                                        <svg class="w-5 h-5 text-gold-classic flex-shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                                        </svg>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="space-y-2">
+                            <label for="tutorAddress" class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-gold-classic">10. Address</label>
+                            <input type="text" id="tutorAddress" required placeholder="Enter your full residential address" 
+                                class="w-full bg-navy-premium/50 border border-slate-700 focus:border-gold-classic focus:ring-1 focus:ring-gold-classic rounded-lg px-3.5 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base text-white placeholder-slate-500 transition-all outline-none">
+                        </div>
+
+                        <!-- Tutor Application Submit Button -->
+                        <div class="pt-4">
+                            <button type="submit" id="tutorSubmitBtn" class="gold-glow gold-glow-hover w-full py-4 bg-gradient-to-r from-gold-dark via-gold-classic to-gold-light text-navy-deep text-xs sm:text-sm font-bold tracking-widest uppercase rounded-lg transform hover:-translate-y-0.5 transition-all duration-200">
+                                Submit Application Form
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- PAGE 3: Admission Success Confirmation -->
+            <div id="page-success" class="hidden space-y-8 transition-all duration-500 text-center px-2 sm:px-0">
+                <div class="inline-flex p-4 bg-gold-glow/10 rounded-full text-gold-classic border border-gold-classic/30 animate-bounce">
+                    <svg class="w-10 h-10 sm:w-12 sm:h-12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                
+                <div class="space-y-3">
+                    <h2 class="font-cinzel text-2xl sm:text-4xl font-bold tracking-wide text-white">Application Recorded</h2>
+                    <p class="text-[10px] sm:text-sm text-gold-classic tracking-widest uppercase">Connecting Knowledge. Connecting Futures.</p>
+                </div>
+
+                <div class="max-w-md mx-auto bg-navy-card border border-gold-glow/50 p-5 sm:p-6 rounded-2xl text-left space-y-4 shadow-xl">
+                    <h4 class="text-[10px] sm:text-xs uppercase tracking-widest text-gold-classic border-b border-slate-800 pb-2 font-bold">Onboarding Overview</h4>
+                    <div class="space-y-3 text-xs sm:text-sm font-inter">
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Student Name</span>
+                            <span class="text-white font-semibold" id="sum-name">-</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Mobile</span>
+                            <span class="text-white font-semibold text-xs" id="sum-mobile">-</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Email</span>
+                            <span class="text-white font-semibold text-xs" id="sum-email">-</span>
+                        </div>
+                        <div class="flex flex-col border-b border-slate-800/60 pb-1.5 gap-0.5">
+                            <span class="text-slate-400">Home Address</span>
+                            <span class="text-white font-medium text-xs truncate" id="sum-address">-</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Board</span>
+                            <span class="text-white font-semibold" id="sum-board">-</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Grade / Standard</span>
+                            <span class="text-white font-semibold" id="sum-grade">-</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/60 pb-1.5">
+                            <span class="text-slate-400">Subjects</span>
+                            <span class="text-gold-classic font-semibold" id="sum-subjects">-</span>
+                        </div>
+                        <div class="flex flex-col gap-1">
+                            <span class="text-slate-400">Requested Schedule</span>
+                            <span class="text-slate-200 text-xs italic bg-navy-premium/60 p-2.5 rounded border border-slate-800 mt-1" id="sum-timings">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6 max-w-lg mx-auto">
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                        Thank you for choosing Torah Academy. Your academic requirements will be evaluated comprehensively by our elite tutors, and the most compatible educator will reach out to you at the earliest.
+                    </p>
+                    <div class="flex flex-col gap-2 pt-2 max-w-sm mx-auto">
+                        <button onclick="navigateTo('home')" class="w-full py-3 bg-navy-premium hover:bg-navy-premium/80 text-gold-classic font-semibold text-xs uppercase tracking-widest rounded-lg border border-gold-classic/20 transition-all">
+                            Back To Home Page
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 4: Staff Admissions Dashboard -->
+            <div id="page-admin" class="hidden space-y-6 transition-all duration-500">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-gold-glow pb-4">
+                    <div>
+                        <h2 class="font-cinzel text-xl sm:text-2xl font-bold text-white tracking-wider">Admissions Dashboard</h2>
+                        <div class="flex items-center gap-2 mt-1">
+                            <span id="role-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-gold-classic text-navy-deep">Owner</span>
+                            <p class="text-[10px] sm:text-xs text-gold-classic tracking-widest uppercase">Portal Management Console</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-2 w-full sm:w-auto">
+                        <button onclick="logoutAdmin()" class="px-4 py-2 border border-red-500/40 text-red-400 text-xs font-semibold rounded-lg hover:bg-red-500/10 transition-all">
+                            Exit Dashboard
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dashboard Category Tabs -->
+                <div class="flex border-b border-slate-800 overflow-x-auto scrollbar-none" id="admin-tabs-nav">
+                    <button onclick="switchAdminTab('students')" id="tabBtn-students" class="py-2.5 px-4 sm:px-6 font-cinzel text-[11px] sm:text-xs uppercase tracking-wider font-semibold border-b-2 border-gold-classic text-gold-classic transition-all outline-none whitespace-nowrap">
+                        Student Inquiries
+                    </button>
+                    <button onclick="switchAdminTab('tutors')" id="tabBtn-tutors" class="py-2.5 px-4 sm:px-6 font-cinzel text-[11px] sm:text-xs uppercase tracking-wider font-semibold border-b-2 border-transparent text-slate-400 hover:text-white transition-all outline-none whitespace-nowrap">
+                        Tutor Applicants
+                    </button>
+                    <button onclick="switchAdminTab('verified-tutors')" id="tabBtn-verified-tutors" class="py-2.5 px-4 sm:px-6 font-cinzel text-[11px] sm:text-xs uppercase tracking-wider font-semibold border-b-2 border-transparent text-slate-400 hover:text-white transition-all outline-none whitespace-nowrap">
+                        List of Tutors
+                    </button>
+                </div>
+
+                <!-- Section 1: Student Leads -->
+                <div id="admin-sec-students" class="space-y-6">
+                    <!-- Stats Panel (Owners only, Tutors see general inquiries banner) -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="owner-stats-panel">
+                        <div class="bg-navy-card border border-gold-glow/20 p-4 rounded-xl">
+                            <span class="text-[10px] uppercase text-slate-400 tracking-wider font-semibold block mb-1">Total Submissions</span>
+                            <span id="stat-total" class="font-cinzel text-2xl font-bold text-gold-classic">0</span>
+                        </div>
+                        <div class="bg-navy-card border border-gold-glow/20 p-4 rounded-xl">
+                            <span class="text-[10px] uppercase text-slate-400 tracking-wider font-semibold block mb-1">CBSE Students</span>
+                            <span id="stat-cbse" class="font-cinzel text-2xl font-bold text-white">0</span>
+                        </div>
+                        <div class="bg-navy-card border border-gold-glow/20 p-4 rounded-xl">
+                            <span class="text-[10px] uppercase text-slate-400 tracking-wider font-semibold block mb-1">ICSE / ISC Students</span>
+                            <span id="stat-icse" class="font-cinzel text-2xl font-bold text-white">0</span>
+                        </div>
+                        <div class="bg-navy-card border border-gold-glow/20 p-4 rounded-xl">
+                            <span class="text-[10px] uppercase text-slate-400 tracking-wider font-semibold block mb-1">Cambridge / Other</span>
+                            <span id="stat-other" class="font-cinzel text-2xl font-bold text-white">0</span>
+                        </div>
+                    </div>
+
+                    <!-- Filters & Controls -->
+                    <div class="bg-navy-premium/40 border border-slate-800 p-4 rounded-xl flex flex-col md:flex-row gap-4">
+                        <div class="flex-grow">
+                            <input type="text" id="adminSearchInput" oninput="filterSubmissions()" placeholder="Search student name, email, or subjects..."
+                                class="w-full bg-navy-card border border-slate-700 rounded-lg px-4 py-2 text-xs sm:text-sm text-white placeholder-slate-500 transition-all outline-none focus:border-gold-classic">
+                        </div>
+                        <div class="flex gap-2">
+                            <select id="adminGradeFilter" onchange="filterSubmissions()" class="bg-navy-card border border-slate-700 rounded-lg px-4 py-2 text-xs text-white outline-none focus:border-gold-classic">
+                                <option value="">All Grades</option>
+                                <option value="Primary">Primary (Grades 1-5)</option>
+                                <option value="Middle">Middle (Grades 6-8)</option>
+                                <option value="High">High (Grades 9-10)</option>
+                                <option value="Senior">Senior (Grade 11/12/PUC)</option>
+                            </select>
+                            <select id="adminBoardFilter" onchange="filterSubmissions()" class="bg-navy-card border border-slate-700 rounded-lg px-4 py-2 text-xs text-white outline-none focus:border-gold-classic">
+                                <option value="">All Boards</option>
+                                <option value="CBSE">CBSE</option>
+                                <option value="ICSE">ICSE / ISC</option>
+                                <option value="Cambridge">Cambridge</option>
+                                <option value="International Baccalaureate">IB</option>
+                                <option value="State Board">State Board</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Table Content Container -->
+                    <div class="bg-navy-card border border-gold-glow/30 rounded-2xl overflow-hidden shadow-2xl">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-800 bg-navy-premium/60 text-[10px] uppercase tracking-wider text-gold-classic font-semibold">
+                                        <th class="py-4 px-6">Student Info</th>
+                                        <th class="py-4 px-6">Education Details</th>
+                                        <th class="py-4 px-6">Subjects Needed</th>
+                                        <th class="py-4 px-6">Timings / Hours</th>
+                                        <th class="py-4 px-6 text-right">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admissionsTableBody" class="divide-y divide-slate-800/60 text-xs sm:text-sm">
+                                    <tr>
+                                        <td colspan="5" class="py-12 text-center text-slate-500">
+                                            Loading student application logs...
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 2: Tutor Applications (Pending) -->
+                <div id="admin-sec-tutors" class="hidden space-y-6">
+                    <div class="bg-navy-premium/40 border border-slate-800 p-4 rounded-xl flex flex-col md:flex-row gap-4">
+                        <div class="flex-grow">
+                            <input type="text" id="tutorSearchInput" oninput="filterTutors()" placeholder="Search pending tutor name, email, ID proof or experience..."
+                                class="w-full bg-navy-card border border-slate-700 rounded-lg px-4 py-2 text-xs sm:text-sm text-white placeholder-slate-500 transition-all outline-none focus:border-gold-classic">
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-card border border-gold-glow/30 rounded-2xl overflow-hidden shadow-2xl">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-800 bg-navy-premium/60 text-[10px] uppercase tracking-wider text-gold-classic font-semibold">
+                                        <th class="py-4 px-6">Tutor Info</th>
+                                        <th class="py-4 px-6">Identity Verification</th>
+                                        <th class="py-4 px-6">Experience & Age</th>
+                                        <th class="py-4 px-6">Home Address</th>
+                                        <th class="py-4 px-6 text-right">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tutorsTableBody" class="divide-y divide-slate-800/60 text-xs sm:text-sm">
+                                    <tr>
+                                        <td colspan="5" class="py-12 text-center text-slate-500">
+                                            No pending tutor applications received yet.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 3: Verified Tutors List (Approved) -->
+                <div id="admin-sec-verified-tutors" class="hidden space-y-6">
+                    <div class="bg-navy-premium/40 border border-slate-800 p-4 rounded-xl flex flex-col md:flex-row gap-4">
+                        <div class="flex-grow">
+                            <input type="text" id="verifiedTutorSearchInput" oninput="filterVerifiedTutors()" placeholder="Search verified tutor name, email, ID proof or experience..."
+                                class="w-full bg-navy-card border border-slate-700 rounded-lg px-4 py-2 text-xs sm:text-sm text-white placeholder-slate-500 transition-all outline-none focus:border-gold-classic">
+                        </div>
+                    </div>
+
+                    <div class="bg-navy-card border border-gold-glow/30 rounded-2xl overflow-hidden shadow-2xl">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="border-b border-slate-800 bg-navy-premium/60 text-[10px] uppercase tracking-wider text-gold-classic font-semibold">
+                                        <th class="py-4 px-6">Tutor Info</th>
+                                        <th class="py-4 px-6">Identity Verification</th>
+                                        <th class="py-4 px-6">Experience & Age</th>
+                                        <th class="py-4 px-6">Home Address</th>
+                                        <th class="py-4 px-6 text-right">Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="verifiedTutorsTableBody" class="divide-y divide-slate-800/60 text-xs sm:text-sm">
+                                    <tr>
+                                        <td colspan="5" class="py-12 text-center text-slate-500">
+                                            No verified tutors on file. Approved tutor applications will populate here.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Custom Elegant Gold Notification Modal (Avoids system alert blocking) -->
+    <div id="custom-alert-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/85 backdrop-blur-sm animate-fade-in">
+        <div class="bg-navy-card border border-gold-classic max-w-sm w-full p-6 rounded-2xl text-center space-y-4 shadow-2xl">
+            <h3 class="font-cinzel text-lg text-gold-classic font-bold" id="modal-title">Notification</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" id="modal-message"></p>
+            <button onclick="closeCustomAlert()" class="w-full py-2.5 bg-gradient-to-r from-gold-dark to-gold-classic text-navy-deep font-bold rounded-lg text-xs uppercase tracking-wider hover:bg-gold-light transition-all">
+                Acknowledge
+            </button>
+        </div>
+    </div>
+
+    <!-- Staff Portal Choice Modal (Apply or Login selection gateway) -->
+    <div id="staff-gateway-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+        <div class="bg-navy-card border border-gold-glow max-w-sm w-full p-6 rounded-2xl space-y-6 shadow-2xl text-center">
+            <div class="space-y-1">
+                <h3 class="font-cinzel text-xl text-gold-classic font-bold tracking-wider">Staff & Tutors</h3>
+                <p class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Torah Academy Administrative Gateway</p>
+            </div>
+            
+            <div class="flex flex-col gap-3">
+                <button onclick="triggerTutorApplication()" class="w-full py-3.5 bg-gradient-to-r from-gold-dark to-gold-classic text-navy-deep font-bold rounded-lg text-xs uppercase tracking-widest hover:bg-gold-light transition-all gold-glow">
+                    Apply as a Tutor (Sign Up)
+                </button>
+                <button onclick="triggerDirectorLogin()" class="w-full py-3.5 bg-navy-premium border border-gold-classic/40 hover:border-gold-classic text-gold-classic hover:text-white font-bold rounded-lg text-xs uppercase tracking-widest transition-all">
+                    Director & Staff Login
+                </button>
+            </div>
+
+            <button onclick="closeGatewayModal()" class="text-xs text-slate-500 hover:text-white underline transition-all">
+                Close Portal Access
+            </button>
+        </div>
+    </div>
+
+    <!-- Director / Staff Access Login Modal -->
+    <div id="admin-passcode-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/90 backdrop-blur-md">
+        <div class="bg-navy-card border border-gold-glow max-w-sm w-full p-6 rounded-2xl space-y-5 shadow-2xl">
+            <div class="text-center space-y-1">
+                <h3 class="font-cinzel text-xl text-gold-classic font-bold tracking-wider">Staff Authentication</h3>
+                <p class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold">Authorized Torah Academy Portal</p>
+            </div>
+            
+            <form id="staffLoginForm" onsubmit="handleStaffLogin(event)" class="space-y-4">
+                <!-- Email Field -->
+                <div class="space-y-1.5">
+                    <label for="staffEmailField" class="block text-[10px] uppercase font-bold text-gold-classic tracking-wider">Email Address</label>
+                    <input type="email" id="staffEmailField" required placeholder="e.g. director@torah.academy" 
+                        class="w-full bg-navy-premium border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-500 transition-all outline-none focus:border-gold-classic">
+                </div>
+
+                <!-- Password Field -->
+                <div class="space-y-1.5">
+                    <label for="staffPasswordField" class="block text-[10px] uppercase font-bold text-gold-classic tracking-wider">Password</label>
+                    <input type="password" id="staffPasswordField" required placeholder="••••••••" 
+                        class="w-full bg-navy-premium border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white placeholder-slate-500 tracking-wider transition-all outline-none focus:border-gold-classic">
+                </div>
+
+                <!-- Hint of Credentials for User Evaluation -->
+                <div class="bg-navy-deep/60 p-2.5 rounded border border-slate-800 text-[9px] text-slate-400 leading-normal space-y-1">
+                    <p class="font-bold uppercase tracking-wider text-gold-classic">Pre-registered accounts:</p>
+                    <p>&bull; Owner: <span class="text-white select-all">director@torah.academy</span> / <span class="text-white">TORAH2026</span></p>
+                    <p>&bull; Tutor: <span class="text-white select-all">tutor@torah.academy</span> / <span class="text-white">TUTOR2026</span></p>
+                </div>
+
+                <!-- Actions buttons -->
+                <div class="flex gap-2 pt-2">
+                    <button type="button" onclick="closeAdminLoginModal()" class="w-1/2 py-2.5 border border-slate-700 text-slate-400 font-bold rounded-lg text-xs uppercase tracking-wider hover:bg-slate-800 transition-all">
+                        Cancel
+                    </button>
+                    <button type="submit" class="w-1/2 py-2.5 bg-gold-classic text-navy-deep font-bold rounded-lg text-xs uppercase tracking-wider hover:bg-gold-light transition-all">
+                        Authenticate
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Grand Footplate with Official Poster Slogans & Details - Responsive Layout -->
+    <footer class="w-full py-6 sm:py-8 px-4 bg-navy-card/90 border-t border-gold-glow/20 text-center space-y-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+            <div class="text-center md:text-left space-y-1">
+                <p class="font-cinzel text-gold-classic tracking-widest font-semibold text-sm">TORAH ACADEMY</p>
+                <p class="text-slate-400">Bridging Minds. Building Futures.</p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-4 text-slate-400 text-xs">
+                <!-- Quick Dial Call Action (Footer) -->
+                <a href="tel:+918073304510" class="text-slate-500 hover:text-gold-classic flex items-center gap-1.5 transition-all">
+                    <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
+                    <span class="hidden xs:inline">CALL:</span> <span>+91 80733 04510</span>
+                </a>
+                <span>&copy; 2026 Torah Academy. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firestore / Firebase Integration Module -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, collection, addDoc, onSnapshot, deleteDoc, updateDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Environment configuration
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'torah-academy-portal';
+        let db = null;
+        let auth = null;
+        let isFirebaseActive = false;
+
+        // Establish connection to Firebase database
+        try {
+            if (typeof __firebase_config !== 'undefined') {
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+                isFirebaseActive = true;
+                
+                // Export login trigger cleanly so standard inline Javascript can leverage it
+                window.firebaseAuthLogin = async function(email, password) {
+                    return await signInWithEmailAndPassword(auth, email, password);
+                };
+            }
+        } catch (err) {
+            console.error("Firebase Initialization failed. Working in local preview fallback mode:", err);
+        }
+
+        // Global variables for local and cloud sync
+        window.allSubmissions = [];
+        window.allTutors = [];
+        window.isFirebaseActive = isFirebaseActive;
+
+        // Authenticate before executing queries
+        async function authenticateAndInitialize() {
+            if (!isFirebaseActive) {
+                console.warn("Working offline/local. Submissions will be kept in memory for this session.");
+                // Add default static mock tutors list so the assignment dropdown works locally on first preview
+                window.allTutors = [
+                    { id: 'tut1', tutorName: 'Prof. David Miller', tutorEmail: 'david.miller@torah.academy', tutorMobile: '+91 98765 43210', tutorExperience: '8', tutorIdType: 'Aadhaar Card', status: 'approved' },
+                    { id: 'tut2', tutorName: 'Dr. Sarah Joseph', tutorEmail: 'sarah.joseph@torah.academy', tutorMobile: '+91 91234 56789', tutorExperience: '12', tutorIdType: 'Passport', status: 'approved' },
+                    { id: 'tut3', tutorName: 'Mr. Johnathan Smith (Applicant)', tutorEmail: 'johnsmith@example.com', tutorMobile: '+91 88888 77777', tutorExperience: '4', tutorIdType: 'PAN Card', status: 'pending' }
+                ];
+                return;
+            }
+
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+                console.log("Firebase Authenticated as UID:", auth.currentUser?.uid);
+                
+                // Initialize real-time submission synchronization list
+                listenToSubmissions();
+                listenToTutors();
+            } catch (err) {
+                console.error("Firebase authentication error. Using local database model:", err);
+            }
+        }
+
+        // Fetch and sync data cleanly
+        function listenToSubmissions() {
+            if (!db) return;
+            const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'submissions');
+            
+            onSnapshot(colRef, (snapshot) => {
+                const temp = [];
+                snapshot.forEach(docSnap => {
+                    temp.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                
+                // Perform sorting inside JS memory
+                temp.sort((a, b) => new Date(b.submittedAt) - new Date(a.submittedAt));
+                window.allSubmissions = temp;
+                
+                // If currently rendering the admin view, refresh list automatically
+                if (window.currentActivePage === 'admin') {
+                    window.renderAdminDashboard();
+                }
+            }, (error) => {
+                console.error("Real-time database connection suspended:", error);
+            });
+        }
+
+        // Monitor Tutor Applications path
+        function listenToTutors() {
+            if (!db) return;
+            const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'tutors');
+            
+            onSnapshot(colRef, (snapshot) => {
+                const temp = [];
+                snapshot.forEach(docSnap => {
+                    temp.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                temp.sort((a, b) => new Date(b.submittedAt) - new Date(a.submittedAt));
+                window.allTutors = temp;
+                
+                if (window.currentActivePage === 'admin') {
+                    window.renderTutorsList();
+                    window.renderVerifiedTutorsList();
+                    window.renderAdminDashboard(); // Refresh student's assignment selector dropdown options
+                }
+            }, (error) => {
+                console.error("Real-time database tutor sync suspended:", error);
+            });
+        }
+
+        // Write Student Application Form Data to Cloud Storage
+        window.saveSubmissionToCloud = async function(formData) {
+            if (!isFirebaseActive || !db || !auth.currentUser) {
+                // local persistent simulation fallback
+                window.allSubmissions.unshift({
+                    id: crypto.randomUUID(),
+                    ...formData
+                });
+                return true;
+            }
+
+            try {
+                const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'submissions');
+                await addDoc(colRef, formData);
+                return true;
+            } catch (err) {
+                console.error("Cloud Write operation rejected:", err);
+                return false;
+            }
+        };
+
+        // Write Tutor registration form to Cloud Storage
+        window.saveTutorToCloud = async function(tutorData) {
+            if (!isFirebaseActive || !db || !auth.currentUser) {
+                window.allTutors.unshift({
+                    id: crypto.randomUUID(),
+                    ...tutorData
+                });
+                return true;
+            }
+
+            try {
+                const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'tutors');
+                await addDoc(colRef, tutorData);
+                return true;
+            } catch (err) {
+                console.error("Cloud Tutor application upload failed:", err);
+                return false;
+            }
+        };
+
+        // Connect/Assign Tutor to student securely
+        window.assignTutorToStudentInCloud = async function(studentId, tutorName) {
+            if (!isFirebaseActive || !db) {
+                const student = window.allSubmissions.find(s => s.id === studentId);
+                if (student) {
+                    student.assignedTutor = tutorName;
+                    window.renderAdminDashboard();
+                    return true;
+                }
+                return false;
+            }
+
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'submissions', studentId);
+                await updateDoc(docRef, { assignedTutor: tutorName });
+                return true;
+            } catch (err) {
+                console.error("Error assigning tutor:", err);
+                return false;
+            }
+        };
+
+        // Approve pending tutor
+        window.approveTutorInCloud = async function(tutorId) {
+            if (!isFirebaseActive || !db) {
+                const tutor = window.allTutors.find(t => t.id === tutorId);
+                if (tutor) {
+                    tutor.status = 'approved';
+                    window.renderTutorsList();
+                    window.renderVerifiedTutorsList();
+                    window.renderAdminDashboard();
+                    return true;
+                }
+                return false;
+            }
+
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'tutors', tutorId);
+                await updateDoc(docRef, { status: 'approved' });
+                return true;
+            } catch (err) {
+                console.error("Error approving tutor on cloud:", err);
+                return false;
+            }
+        };
+
+        // Staff student submission deletion/archival
+        window.deleteSubmissionFromCloud = async function(docId) {
+            if (!isFirebaseActive || !db) {
+                window.allSubmissions = window.allSubmissions.filter(item => item.id !== docId);
+                window.renderAdminDashboard();
+                return;
+            }
+
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'submissions', docId);
+                await deleteDoc(docRef);
+                window.showCustomAlert("Record Removed", "Admission application has been deleted successfully.");
+            } catch (err) {
+                console.error("Deletion operation denied:", err);
+                window.showCustomAlert("Error", "You lack authorization to modify this record.");
+            }
+        };
+
+        // Staff tutor applications deletion/archival (Decline actions run here)
+        window.deleteTutorFromCloud = async function(docId) {
+            if (!isFirebaseActive || !db) {
+                window.allTutors = window.allTutors.filter(item => item.id !== docId);
+                window.renderTutorsList();
+                window.renderVerifiedTutorsList();
+                return;
+            }
+
+            try {
+                const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'tutors', docId);
+                await deleteDoc(docRef);
+            } catch (err) {
+                console.error("Deletion operation denied:", err);
+                window.showCustomAlert("Error", "You lack authorization to delete this profile.");
+            }
+        };
+
+        // Launch initialization processes
+        authenticateAndInitialize();
+    </script>
+
+    <!-- Interactive Navigation & Form Handling Logic -->
+    <script>
+        // Official Production Web App endpoint URL provided by the user
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxQFklTFxsnofzRHFUWeSnyhjiRT7cf2_0RZaORO8D2CT_VgfnmroUejum-QeVAl8pEQA/exec";
+
+        window.currentActivePage = 'home';
+        window.adminTabActive = 'students';
+        window.currentUserRole = 'owner'; // default role, switched dynamically on login
+        let tutorPdfFile = null;
+        let tutorPdfBase64 = null;
+        let tutorPdfFileName = "";
+
+        // Simple client state routing helper
+        function navigateTo(pageId) {
+            window.currentActivePage = pageId;
+            const pages = ['home', 'signup', 'tutorsignup', 'success', 'admin'];
+            pages.forEach(p => {
+                const element = document.getElementById(`page-${p}`);
+                if (p === pageId) {
+                    element.classList.remove('hidden');
+                    element.classList.add('opacity-100');
+                    element.classList.remove('opacity-0');
+                } else {
+                    element.classList.add('hidden');
+                    element.classList.remove('opacity-100');
+                    element.classList.add('opacity-0');
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Custom notification dialog triggers
+        function showCustomAlert(title, message) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-message').innerHTML = message;
+            document.getElementById('custom-alert-modal').classList.remove('hidden');
+        }
+
+        function closeCustomAlert() {
+            document.getElementById('custom-alert-modal').classList.add('hidden');
+        }
+
+        // Gateway access modal prompts
+        function openGatewayModal() {
+            document.getElementById('staff-gateway-modal').classList.remove('hidden');
+        }
+
+        function closeGatewayModal() {
+            document.getElementById('staff-gateway-modal').classList.add('hidden');
+        }
+
+        function triggerTutorApplication() {
+            closeGatewayModal();
+            navigateTo('tutorsignup');
+        }
+
+        function triggerDirectorLogin() {
+            closeGatewayModal();
+            triggerAdminLoginModal();
+        }
+
+        // Staff Credentials Login Prompts
+        function triggerAdminLoginModal() {
+            document.getElementById('staffEmailField').value = '';
+            document.getElementById('staffPasswordField').value = '';
+            document.getElementById('admin-passcode-modal').classList.remove('hidden');
+            setTimeout(() => document.getElementById('staffEmailField').focus(), 150);
+        }
+
+        // Closes login screen
+        function closeAdminLoginModal() {
+            document.getElementById('admin-passcode-modal').classList.add('hidden');
+        }
+
+        // Authenticate Torah staff/tutors securely
+        async function handleStaffLogin(event) {
+            event.preventDefault();
+
+            const email = document.getElementById('staffEmailField').value.trim();
+            const password = document.getElementById('staffPasswordField').value;
+
+            // 1. Firebase Cloud Sign-In integration
+            if (window.isFirebaseActive && typeof window.firebaseAuthLogin === 'function') {
+                try {
+                    await window.firebaseAuthLogin(email, password);
+                    // Determine role based on email address
+                    if (email === 'director@torah.academy') {
+                        window.currentUserRole = 'owner';
+                    } else {
+                        window.currentUserRole = 'tutor';
+                    }
+                    finalizeLogin();
+                    return;
+                } catch (error) {
+                    console.warn("Cloud credentials rejected. Attempting premium local credentials evaluation.");
+                }
+            }
+
+            // 2. Default Static Premium Fallbacks for instant sandbox evaluation
+            if (email === 'director@torah.academy' && password === 'TORAH2026') {
+                window.currentUserRole = 'owner';
+                finalizeLogin();
+            } else if (email === 'tutor@torah.academy' && password === 'TUTOR2026') {
+                window.currentUserRole = 'tutor';
+                finalizeLogin();
+            } else {
+                showCustomAlert("Authentication Failed", "The credentials provided do not match our staff database records. Please try again.");
+            }
+        }
+
+        function finalizeLogin() {
+            closeAdminLoginModal();
+            navigateTo('admin');
+            
+            const portalBtn = document.getElementById('staff-portal-btn-container');
+            if (portalBtn) {
+                portalBtn.classList.add('hidden');
+            }
+            
+            // Adjust interface layout depending on role
+            const roleBadge = document.getElementById('role-badge');
+            const adminTabsNav = document.getElementById('admin-tabs-nav');
+            const ownerStatsPanel = document.getElementById('owner-stats-panel');
+
+            if (window.currentUserRole === 'owner') {
+                roleBadge.textContent = "Director / Owner";
+                roleBadge.className = "px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-gold-classic text-navy-deep";
+                adminTabsNav.classList.remove('hidden'); // Show Admin Category Navigation tabs
+                ownerStatsPanel.classList.remove('hidden'); // Show Stats Grid
+                switchAdminTab('students');
+            } else {
+                roleBadge.textContent = "Tutor View Only";
+                roleBadge.className = "px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-navy-premium text-gold-classic border border-gold-glow";
+                adminTabsNav.classList.add('hidden'); // Hide Tutors tab
+                ownerStatsPanel.classList.add('hidden'); // Hide stats panel to preserve simple overview
+                switchAdminTab('students');
+                showCustomAlert("Tutor Hub Active", "Welcome to Torah Academy Tutor Portal. You have secure, read-only admissions access for student records.");
+            }
+
+            renderAdminDashboard();
+            renderTutorsList();
+            renderVerifiedTutorsList();
+        }
+
+        function logoutAdmin() {
+            navigateTo('home');
+            
+            const portalBtn = document.getElementById('staff-portal-btn-container');
+            if (portalBtn) {
+                portalBtn.classList.remove('hidden');
+            }
+        }
+
+        // Switch between Student leads, Tutor applications, or Verified Tutors within Dashboard
+        function switchAdminTab(tabName) {
+            window.adminTabActive = tabName;
+            const studentsBtn = document.getElementById('tabBtn-students');
+            const tutorsBtn = document.getElementById('tabBtn-tutors');
+            const verifiedTutorsBtn = document.getElementById('tabBtn-verified-tutors');
+            
+            const studentsSec = document.getElementById('admin-sec-students');
+            const tutorsSec = document.getElementById('admin-sec-tutors');
+            const verifiedTutorsSec = document.getElementById('admin-sec-verified-tutors');
+
+            // Reset all buttons styling
+            studentsBtn.classList.remove('border-gold-classic', 'text-gold-classic');
+            studentsBtn.classList.add('border-transparent', 'text-slate-400');
+            tutorsBtn.classList.remove('border-gold-classic', 'text-gold-classic');
+            tutorsBtn.classList.add('border-transparent', 'text-slate-400');
+            if (verifiedTutorsBtn) {
+                verifiedTutorsBtn.classList.remove('border-gold-classic', 'text-gold-classic');
+                verifiedTutorsBtn.classList.add('border-transparent', 'text-slate-400');
+            }
+
+            // Hide all sections
+            studentsSec.classList.add('hidden');
+            tutorsSec.classList.add('hidden');
+            verifiedTutorsSec.classList.add('hidden');
+
+            // Show active section & style active button
+            if (tabName === 'students') {
+                studentsBtn.classList.add('border-gold-classic', 'text-gold-classic');
+                studentsBtn.classList.remove('border-transparent', 'text-slate-400');
+                studentsSec.classList.remove('hidden');
+            } else if (tabName === 'tutors') {
+                tutorsBtn.classList.add('border-gold-classic', 'text-gold-classic');
+                tutorsBtn.classList.remove('border-transparent', 'text-slate-400');
+                tutorsSec.classList.remove('hidden');
+                renderTutorsList();
+            } else if (tabName === 'verified-tutors') {
+                if (verifiedTutorsBtn) {
+                    verifiedTutorsBtn.classList.add('border-gold-classic', 'text-gold-classic');
+                    verifiedTutorsBtn.classList.remove('border-transparent', 'text-slate-400');
+                }
+                verifiedTutorsSec.classList.remove('hidden');
+                renderVerifiedTutorsList();
+            }
+        }
+
+        // Validate and store selected PDF metrics & read raw content for Cloud Sheets
+        window.handleTutorPdfSelected = function(event) {
+            const file = event.target.files[0];
+            const placeholder = document.getElementById('tutorPdfPlaceholder');
+            if (file) {
+                if (file.type !== "application/pdf") {
+                    showCustomAlert("Invalid Format", "Only PDF documents are allowed for official identity verification.");
+                    event.target.value = "";
+                    placeholder.textContent = "Select ID PDF File";
+                    tutorPdfFile = null;
+                    tutorPdfBase64 = null;
+                    tutorPdfFileName = "";
+                    return;
+                }
+                if (file.size > 5 * 1024 * 1024) { // 5MB limit
+                    showCustomAlert("File Too Large", "To preserve secure transmission pathways, please upload a PDF under 5MB.");
+                    event.target.value = "";
+                    placeholder.textContent = "Select ID PDF File";
+                    tutorPdfFile = null;
+                    tutorPdfBase64 = null;
+                    tutorPdfFileName = "";
+                    return;
+                }
+                placeholder.textContent = file.name;
+                tutorPdfFile = {
+                    name: file.name,
+                    size: (file.size / (1024 * 1024)).toFixed(2) + " MB"
+                };
+
+                // Read file as base64 and extract pure raw string
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    tutorPdfBase64 = e.target.result.split(',')[1];
+                    tutorPdfFileName = file.name;
+                };
+                reader.readAsDataURL(file);
+            }
+        };
+
+        // Student Form Submission Logic
+        async function submitOnboardingForm(event) {
+            event.preventDefault();
+            
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Securing Cloud Storage...";
+
+            const name = document.getElementById('studentName').value;
+            const mobile = document.getElementById('mobileNumber').value;
+            const email = document.getElementById('emailAddress').value;
+            const address = document.getElementById('studentAddress').value;
+            const dob = document.getElementById('dob').value;
+            const age = document.getElementById('age').value;
+            const grade = document.getElementById('grade').value;
+            const board = document.getElementById('board').value;
+            const subjects = document.getElementById('subjects').value;
+            const timings = document.getElementById('timings').value;
+
+            const formData = {
+                name, mobile, email, address, dob, age, grade, board, subjects, timings,
+                assignedTutor: "", // Default empty assigned tutor
+                submittedAt: new Date().toISOString()
+            };
+
+            // Write to Cloud Database
+            const writeSuccess = await window.saveSubmissionToCloud(formData);
+
+            // Write straight to Google Sheets workbook (Production Connector endpoint)
+            try {
+                const sheetPayload = {
+                    formType: 'student',
+                    name, mobile, email, address, dob, age, grade, board, subjects, timings
+                };
+
+                // Utilizing text/plain content type to bypass CORS constraints smoothly
+                await fetch(GOOGLE_SCRIPT_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "text/plain" },
+                    body: JSON.stringify(sheetPayload)
+                });
+            } catch (err) {
+                console.warn("Local sandbox sheets payload delivery completed:", err);
+            }
+
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Submit Admission Application";
+
+            if (writeSuccess) {
+                document.getElementById('sum-name').textContent = name;
+                document.getElementById('sum-mobile').textContent = mobile;
+                document.getElementById('sum-email').textContent = email;
+                document.getElementById('sum-address').textContent = address;
+                document.getElementById('sum-board').textContent = board;
+                document.getElementById('sum-grade').textContent = grade;
+                document.getElementById('sum-subjects').textContent = subjects;
+                document.getElementById('sum-timings').textContent = timings;
+
+                document.getElementById('tuitionForm').reset();
+                navigateTo('success');
+            } else {
+                showCustomAlert("Database Interruption", "We were unable to save your information safely. Check your internet connection and try again.");
+            }
+        }
+
+        // Tutor Registration Application Submission
+        async function submitTutorForm(event) {
+            event.preventDefault();
+
+            const tutorSubmitBtn = document.getElementById('tutorSubmitBtn');
+            tutorSubmitBtn.disabled = true;
+            tutorSubmitBtn.textContent = "Registering on Cloud...";
+
+            const tutorName = document.getElementById('tutorName').value;
+            const tutorMobile = document.getElementById('tutorMobile').value;
+            const tutorEmail = document.getElementById('tutorEmail').value;
+            const tutorDob = document.getElementById('tutorDob').value;
+            const tutorAge = document.getElementById('tutorAge').value;
+            const tutorExperience = document.getElementById('tutorExperience').value;
+            const tutorIdType = document.getElementById('tutorIdType').value;
+            const tutorIdNumber = document.getElementById('tutorIdNumber').value;
+            const tutorAddress = document.getElementById('tutorAddress').value;
+
+            const tutorData = {
+                tutorName, tutorMobile, tutorEmail, tutorDob, tutorAge, tutorExperience,
+                tutorIdType, tutorIdNumber, tutorAddress,
+                idPdf: tutorPdfFile, // Include uploaded PDF structural metadata
+                status: "pending", // Default all applicants to pending status
+                submittedAt: new Date().toISOString()
+            };
+
+            // Write to Cloud Database
+            const writeSuccess = await window.saveTutorToCloud(tutorData);
+
+            // Write to Google Sheets & Upload PDF ID proof straight to custom Google Drive folder
+            try {
+                const sheetPayload = {
+                    formType: 'tutor',
+                    tutorName, tutorMobile, tutorEmail, tutorDob, tutorAge, tutorExperience,
+                    tutorIdType, tutorIdNumber, tutorAddress,
+                    fileData: tutorPdfBase64, // pure base64
+                    fileName: tutorPdfFileName
+                };
+
+                await fetch(GOOGLE_SCRIPT_URL, {
+                    method: "POST",
+                    headers: { "Content-Type": "text/plain" },
+                    body: JSON.stringify(sheetPayload)
+                });
+            } catch (err) {
+                console.warn("Local sandbox sheets payload delivery completed:", err);
+            }
+
+            tutorSubmitBtn.disabled = false;
+            tutorSubmitBtn.textContent = "Submit Application Form";
+
+            if (writeSuccess) {
+                document.getElementById('tutorForm').reset();
+                document.getElementById('tutorPdfPlaceholder').textContent = "Select ID PDF File";
+                tutorPdfFile = null;
+                tutorPdfBase64 = null;
+                tutorPdfFileName = "";
+                
+                // Formatted specifically to meet your line-by-line expectations
+                const registrationSuccessMsg = 
+                    "Thank you for choosing our platform, our team will evaluate your inputs and reach out to you through whatsapp on the mobile number you have provided us.<br><br>" +
+                    "<span class='text-gold-classic font-semibold uppercase tracking-wider text-[11px] block bg-navy-premium/50 p-2.5 rounded border border-gold-glow/20'>" +
+                    "Note - The whatsapp text will include your login credentials for the portal." +
+                    "</span><br>" +
+                    "Thank you.";
+
+                showCustomAlert("Application Complete!", registrationSuccessMsg);
+                navigateTo('home');
+            } else {
+                showCustomAlert("Network Error", "We could not save your application safely in our secure directory. Please verify connection metrics and retry.");
+            }
+        }
+
+        // Live Tutor assignment method triggers updates dynamically in cloud and local contexts
+        window.assignTutorToStudent = async function(studentId, tutorName) {
+            const success = await window.assignTutorToStudentInCloud(studentId, tutorName);
+            if (success) {
+                showCustomAlert("Tutor Assigned", `Successfully connected tutor <strong>${tutorName || "None"}</strong> to this student enrollment file.`);
+            } else {
+                showCustomAlert("Operation Failed", "Could not complete assignment. Please try again.");
+            }
+        };
+
+        // Approve incoming pending tutor applications
+        window.approveTutor = async function(tutorId) {
+            const success = await window.approveTutorInCloud(tutorId);
+            if (success) {
+                showCustomAlert("Tutor Approved!", "Tutor profile has been approved and moved to the verified 'List of Tutors' successfully.");
+            } else {
+                showCustomAlert("Operation Failed", "Could not complete approval. Please try again.");
+            }
+        };
+
+        // Decline pending tutor applications (Deletes application completely)
+        window.declineTutor = async function(tutorId) {
+            const confirmAction = confirm("Are you sure you want to decline and permanently delete this tutor's application?");
+            if (!confirmAction) return;
+
+            await window.deleteTutorFromCloud(tutorId);
+            showCustomAlert("Application Declined", "Tutor application has been declined and deleted from the registries.");
+        };
+
+        // Admin Dashboard student table rendering
+        function renderAdminDashboard() {
+            const tableBody = document.getElementById('admissionsTableBody');
+            const dataList = window.allSubmissions || [];
+
+            // Stats update
+            document.getElementById('stat-total').textContent = dataList.length;
+            document.getElementById('stat-cbse').textContent = dataList.filter(s => s.board === 'CBSE').length;
+            document.getElementById('stat-icse').textContent = dataList.filter(s => s.board === 'ICSE / ISC').length;
+            document.getElementById('stat-other').textContent = dataList.filter(s => s.board !== 'CBSE' && s.board !== 'ICSE / ISC').length;
+
+            if (dataList.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-12 text-center text-slate-500">
+                            No student registration applications received yet.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            renderFilteredSubmissions(dataList);
+        }
+
+        // Search & Filter students inside local state list
+        function filterSubmissions() {
+            const searchVal = document.getElementById('adminSearchInput').value.toLowerCase().trim();
+            const gradeFilter = document.getElementById('adminGradeFilter').value;
+            const boardFilter = document.getElementById('adminBoardFilter').value;
+            const dataList = window.allSubmissions || [];
+
+            const filtered = dataList.filter(student => {
+                const matchSearch = !searchVal || 
+                    student.name.toLowerCase().includes(searchVal) ||
+                    student.email.toLowerCase().includes(searchVal) ||
+                    (student.address && student.address.toLowerCase().includes(searchVal)) ||
+                    student.subjects.toLowerCase().includes(searchVal);
+
+                let matchGrade = true;
+                if (gradeFilter) {
+                    const gradeVal = student.grade;
+                    if (gradeFilter === 'Primary') {
+                        matchGrade = ["Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5"].includes(gradeVal);
+                    } else if (gradeFilter === 'Middle') {
+                        matchGrade = ["Grade 6", "Grade 7", "Grade 8"].includes(gradeVal);
+                    } else if (gradeFilter === 'High') {
+                        matchGrade = ["Grade 9", "Grade 10"].includes(gradeVal);
+                    } else if (gradeFilter === 'Senior') {
+                        matchGrade = ["Grade 11 / 1st PUC", "Grade 12 / 2nd PUC"].includes(gradeVal);
+                    }
+                }
+
+                const matchBoard = !boardFilter || student.board.toLowerCase().includes(boardFilter.toLowerCase());
+                return matchSearch && matchGrade && matchBoard;
+            });
+
+            renderFilteredSubmissions(filtered);
+        }
+
+        // Render Student inquiry list (Switches logic depending on Owner/Tutor permissions)
+        function renderFilteredSubmissions(list) {
+            const tableBody = document.getElementById('admissionsTableBody');
+
+            if (list.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-12 text-center text-slate-500 font-inter text-xs">
+                            No student inquiry matches.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            tableBody.innerHTML = list.map(student => {
+                const dateString = student.submittedAt ? new Date(student.submittedAt).toLocaleDateString(undefined, {
+                    month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+                }) : 'N/A';
+
+                // Display dynamic connection details depending on current viewer Role
+                let assignmentUI = '';
+                const tutors = window.allTutors || [];
+                const currentAssigned = student.assignedTutor || '';
+
+                if (window.currentUserRole === 'owner') {
+                    // Only display APPROVED verified tutors in the assign home tutor selector list
+                    const verifiedApprovedTutors = tutors.filter(t => t.status === 'approved');
+                    assignmentUI = `
+                        <div class="mt-2 p-2 bg-navy-premium border border-gold-glow rounded space-y-1">
+                            <label class="block text-[9px] text-slate-400 uppercase tracking-widest font-bold">Assign Home Tutor:</label>
+                            <select onchange="assignTutorToStudent('${student.id}', this.value)" class="bg-navy-deep border border-gold-classic/20 rounded px-2 py-1 text-[11px] text-gold-classic outline-none focus:border-gold-classic w-full">
+                                <option value="">-- No Tutor Connected --</option>
+                                ${verifiedApprovedTutors.map(t => `<option value="${escapeHTML(t.tutorName)}" ${currentAssigned === t.tutorName ? 'selected' : ''}>${escapeHTML(t.tutorName)}</option>`).join('')}
+                            </select>
+                        </div>
+                    `;
+                } else {
+                    // Tutor View is clean and read-only
+                    assignmentUI = `
+                        <div class="mt-2 text-[10px] flex items-center gap-1 bg-navy-deep/40 p-2 rounded border border-slate-800">
+                            <span class="text-slate-400 font-medium">Assigned Tutor:</span>
+                            <span class="text-gold-classic font-bold uppercase tracking-wider">${escapeHTML(currentAssigned || 'Unassigned')}</span>
+                        </div>
+                    `;
+                }
+
+                // Delete restriction logic
+                const actionsColumn = window.currentUserRole === 'owner' ? `
+                    <button onclick="confirmSubmissionDeletion('${student.id}')" class="px-3 py-1 bg-red-500/10 hover:bg-red-500 text-red-400 hover:text-white border border-red-500/20 text-[10px] font-bold uppercase rounded-lg transition-all">
+                        Delete
+                    </button>
+                ` : `
+                    <span class="text-[10px] text-slate-500 italic">No Action Access</span>
+                `;
+
+                return `
+                    <tr class="hover:bg-navy-premium/20 transition-colors">
+                        <td class="py-4 px-6">
+                            <div class="font-bold text-white text-sm">${escapeHTML(student.name)}</div>
+                            <div class="text-slate-400 text-xs">${escapeHTML(student.mobile)}</div>
+                            <div class="text-[10px] text-slate-500 select-all">${escapeHTML(student.email)}</div>
+                            <div class="text-[10px] text-gold-classic font-semibold mt-1 bg-navy-deep/40 p-1.5 rounded border border-slate-800">Address: ${escapeHTML(student.address || 'N/A')}</div>
+                            <div class="text-[9px] text-slate-500 mt-1">Applied: ${dateString}</div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <span class="inline-block bg-navy-premium px-2 py-0.5 rounded text-[10px] border border-slate-700 font-semibold text-white mb-1">
+                                ${escapeHTML(student.grade)}
+                            </span>
+                            <div class="text-xs text-gold-classic font-semibold">${escapeHTML(student.board)}</div>
+                            <div class="text-[10px] text-slate-400">Age: ${escapeHTML(student.age)} | DOB: ${escapeHTML(student.dob)}</div>
+                            ${assignmentUI}
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <div class="max-w-xs truncate font-medium text-xs text-white" title="${escapeHTML(student.subjects)}">
+                                ${escapeHTML(student.subjects)}
+                            </div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-400">
+                            <div class="max-w-xs text-xs whitespace-pre-wrap leading-relaxed italic bg-navy-deep/40 p-2 rounded border border-slate-800">
+                                "${escapeHTML(student.timings)}"
+                            </div>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            ${actionsColumn}
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // Render Tutor application list (Pending applicants only)
+        function renderTutorsList() {
+            const tableBody = document.getElementById('tutorsTableBody');
+            const tutorsList = window.allTutors || [];
+            
+            // Pending tutor applications display status !== 'approved'
+            const pendingList = tutorsList.filter(t => t.status !== 'approved');
+
+            if (pendingList.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-12 text-center text-slate-500">
+                            No pending tutor application records received.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            renderFilteredTutors(pendingList);
+        }
+
+        // Filter pending tutors in local state list
+        function filterTutors() {
+            const searchVal = document.getElementById('tutorSearchInput').value.toLowerCase().trim();
+            const tutorsList = window.allTutors || [];
+            const pendingList = tutorsList.filter(t => t.status !== 'approved');
+
+            const filtered = pendingList.filter(tutor => {
+                return !searchVal || 
+                    tutor.tutorName.toLowerCase().includes(searchVal) ||
+                    tutor.tutorEmail.toLowerCase().includes(searchVal) ||
+                    tutor.tutorIdType.toLowerCase().includes(searchVal) ||
+                    tutor.tutorIdNumber.toLowerCase().includes(searchVal) ||
+                    (tutor.idPdf && tutor.idPdf.name.toLowerCase().includes(searchVal)) ||
+                    (tutor.tutorAddress && tutor.tutorAddress.toLowerCase().includes(searchVal));
+            });
+
+            renderFilteredTutors(filtered);
+        }
+
+        // Populate and render pending tutor fields into dashboard with Accept / Decline controls
+        function renderFilteredTutors(list) {
+            const tableBody = document.getElementById('tutorsTableBody');
+
+            tableBody.innerHTML = list.map(tutor => {
+                const dateString = tutor.submittedAt ? new Date(tutor.submittedAt).toLocaleDateString(undefined, {
+                    month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+                }) : 'N/A';
+
+                const pdfBadge = tutor.idPdf ? `
+                    <div class="mt-1.5 flex items-center gap-1.5 text-[10px] text-gold-classic hover:text-white cursor-pointer select-none" onclick="viewTutorPdf('${escapeHTML(tutor.tutorName)}', '${escapeHTML(tutor.idPdf.name)}')">
+                        <svg class="w-3.5 h-3.5 text-gold-classic flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <span class="underline truncate max-w-[140px]">${escapeHTML(tutor.idPdf.name)} (${escapeHTML(tutor.idPdf.size)})</span>
+                    </div>
+                ` : '<span class="text-[10px] text-slate-500 italic block mt-1.5">No ID PDF Uploaded</span>';
+
+                return `
+                    <tr class="hover:bg-navy-premium/20 transition-colors">
+                        <td class="py-4 px-6">
+                            <div class="font-bold text-white text-sm">${escapeHTML(tutor.tutorName)}</div>
+                            <div class="text-slate-400 text-xs">${escapeHTML(tutor.tutorMobile)}</div>
+                            <div class="text-[10px] text-slate-500 select-all">${escapeHTML(tutor.tutorEmail)}</div>
+                            <div class="text-[9px] text-slate-500 mt-1">Applied: ${dateString}</div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <div class="text-xs font-semibold text-gold-classic">${escapeHTML(tutor.tutorIdType)}</div>
+                            <div class="text-[10px] text-slate-400 font-mono">ID: ${escapeHTML(tutor.tutorIdNumber)}</div>
+                            ${pdfBadge}
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <div class="font-bold text-white text-xs">${escapeHTML(tutor.tutorExperience)} Years Exp</div>
+                            <div class="text-[10px] text-slate-400">Age: ${escapeHTML(tutor.tutorAge)} | DOB: ${escapeHTML(tutor.tutorDob)}</div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-400">
+                            <div class="max-w-xs text-xs bg-navy-deep/40 p-2 rounded border border-slate-800">
+                                ${escapeHTML(tutor.tutorAddress)}
+                            </div>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <div class="flex flex-col sm:flex-row gap-2 justify-end">
+                                <button onclick="approveTutor('${tutor.id}')" class="px-3 py-1 bg-green-500/20 hover:bg-green-600 text-green-400 hover:text-white border border-green-500/30 text-[10px] font-bold uppercase rounded-lg transition-all">
+                                    Accept
+                                </button>
+                                <button onclick="declineTutor('${tutor.id}')" class="px-3 py-1 bg-red-500/10 hover:bg-red-600 text-red-400 hover:text-white border border-red-500/20 text-[10px] font-bold uppercase rounded-lg transition-all">
+                                    Decline
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // Render Verified Tutor list (Approved only)
+        function renderVerifiedTutorsList() {
+            const tableBody = document.getElementById('verifiedTutorsTableBody');
+            const tutorsList = window.allTutors || [];
+            
+            // Verified lists render status === 'approved'
+            const approvedList = tutorsList.filter(t => t.status === 'approved');
+
+            if (approvedList.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="5" class="py-12 text-center text-slate-500">
+                            No verified tutors on file. Approved applicants will appear here.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            renderFilteredVerifiedTutors(approvedList);
+        }
+
+        // Filter verified tutors in local search input
+        function filterVerifiedTutors() {
+            const searchVal = document.getElementById('verifiedTutorSearchInput').value.toLowerCase().trim();
+            const tutorsList = window.allTutors || [];
+            const approvedList = tutorsList.filter(t => t.status === 'approved');
+
+            const filtered = approvedList.filter(tutor => {
+                return !searchVal || 
+                    tutor.tutorName.toLowerCase().includes(searchVal) ||
+                    tutor.tutorEmail.toLowerCase().includes(searchVal) ||
+                    tutor.tutorIdType.toLowerCase().includes(searchVal) ||
+                    tutor.tutorIdNumber.toLowerCase().includes(searchVal) ||
+                    (tutor.idPdf && tutor.idPdf.name.toLowerCase().includes(searchVal)) ||
+                    (tutor.tutorAddress && tutor.tutorAddress.toLowerCase().includes(searchVal));
+            });
+
+            renderFilteredVerifiedTutors(filtered);
+        }
+
+        // Populate and render verified/approved tutor cards in List of Tutors section
+        function renderFilteredVerifiedTutors(list) {
+            const tableBody = document.getElementById('verifiedTutorsTableBody');
+
+            tableBody.innerHTML = list.map(tutor => {
+                const dateString = tutor.submittedAt ? new Date(tutor.submittedAt).toLocaleDateString(undefined, {
+                    month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+                }) : 'N/A';
+
+                const pdfBadge = tutor.idPdf ? `
+                    <div class="mt-1.5 flex items-center gap-1.5 text-[10px] text-gold-classic hover:text-white cursor-pointer select-none" onclick="viewTutorPdf('${escapeHTML(tutor.tutorName)}', '${escapeHTML(tutor.idPdf.name)}')">
+                        <svg class="w-3.5 h-3.5 text-gold-classic flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <span class="underline truncate max-w-[140px]">${escapeHTML(tutor.idPdf.name)} (${escapeHTML(tutor.idPdf.size)})</span>
+                    </div>
+                ` : '<span class="text-[10px] text-slate-500 italic block mt-1.5">No ID PDF Uploaded</span>';
+
+                return `
+                    <tr class="hover:bg-navy-premium/20 transition-colors">
+                        <td class="py-4 px-6">
+                            <div class="font-bold text-white text-sm">${escapeHTML(tutor.tutorName)}</div>
+                            <div class="text-slate-400 text-xs">${escapeHTML(tutor.tutorMobile)}</div>
+                            <div class="text-[10px] text-slate-500 select-all">${escapeHTML(tutor.tutorEmail)}</div>
+                            <div class="text-[9px] text-slate-500 mt-1">Verified Registry Node</div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <div class="text-xs font-semibold text-gold-classic">${escapeHTML(tutor.tutorIdType)}</div>
+                            <div class="text-[10px] text-slate-400 font-mono">ID: ${escapeHTML(tutor.tutorIdNumber)}</div>
+                            ${pdfBadge}
+                        </td>
+                        <td class="py-4 px-6 text-slate-300">
+                            <div class="font-bold text-white text-xs">${escapeHTML(tutor.tutorExperience)} Years Exp</div>
+                            <div class="text-[10px] text-slate-400">Age: ${escapeHTML(tutor.tutorAge)} | DOB: ${escapeHTML(tutor.tutorDob)}</div>
+                        </td>
+                        <td class="py-4 px-6 text-slate-400">
+                            <div class="max-w-xs text-xs bg-navy-deep/40 p-2 rounded border border-slate-800">
+                                ${escapeHTML(tutor.tutorAddress)}
+                            </div>
+                        </td>
+                        <td class="py-4 px-6 text-right">
+                            <button onclick="confirmTutorDeletion('${tutor.id}')" class="px-3 py-1 bg-red-500/10 hover:bg-red-500 text-red-400 hover:text-white border border-red-500/20 text-[10px] font-bold uppercase rounded-lg transition-all">
+                                Delete
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        // Trigger warning deletion modals
+        function confirmSubmissionDeletion(docId) {
+            showCustomAlert("Confirm Deletion", "To permanently remove this student application from our records, please complete verification on the cloud system.");
+            if (!window.isFirebaseActive) {
+                window.allSubmissions = window.allSubmissions.filter(item => item.id !== docId);
+                window.renderAdminDashboard();
+            }
+        }
+
+        function confirmTutorDeletion(docId) {
+            const confirmAction = confirm("Are you sure you want to permanently delete this verified tutor's profile?");
+            if (!confirmAction) return;
+
+            window.deleteTutorFromCloud(docId);
+            showCustomAlert("Tutor Removed", "Successfully deleted the tutor from the verified registries.");
+        }
+
+        // String Sanitizer helper to prevent injection attacks
+        function escapeHTML(str) {
+            if (!str) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+    </script>
+</body>
+</html>
